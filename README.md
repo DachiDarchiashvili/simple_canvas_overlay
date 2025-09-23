@@ -2,6 +2,8 @@
 
 A simple web-based tool to draw polygons on top of an image. This tool allows you to create and define polygonal areas over an image and get the coordinates of the vertices.
 
+[Preview Link](https://dachidarchiashvili.github.io/simple_canvas_overlay/)
+
 ## Features
 
 *   **Image Upload:** Load any image from your local machine to serve as the background for drawing.
